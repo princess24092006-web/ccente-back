@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+!.env.example
+npm-debug.log*
+*.log
+ccente_salon*.sql
+dump*.sql
+*.dump
+uploads/avatars/*
+uploads/servicios/*
+uploads/promociones/*
+!uploads/**/.gitkeep
