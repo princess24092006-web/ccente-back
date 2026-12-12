@@ -6,11 +6,11 @@ services:
     container_name: ccente_backend
     restart: unless-stopped
     ports:
-      - "${PORT:-3000}:3000"
+      - "${PORT:-3005}:3005"
     env_file:
       - .env
     environment:
-      PORT: 3000
+      PORT: 3005
       NODE_ENV: production
       UPLOAD_DIR: /app/uploads
     volumes:
